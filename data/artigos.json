@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "titulo": "Introdução ao Next.js 15 e ao App Router",
+    "slug": "introducao-ao-nextjs-15-e-ao-app-router",
+    "autor": "Henrique A R",
+    "dataPublicacao": "2026-01-12",
+    "resumo": "Entenda os principais conceitos do App Router, Server Components e como eles mudam a forma de construir aplicações em Next.js 15.",
+    "conteudo": "O App Router trouxe uma mudança significativa na forma como construímos aplicações com Next.js. Diferente do antigo Pages Router, agora cada pasta dentro de app representa uma rota, e arquivos como page.tsx, layout.tsx e loading.tsx têm significados especiais dentro dessa estrutura.\n\nUm dos maiores diferenciais é que, por padrão, todos os componentes dentro da pasta app são Server Components. Isso significa que podemos buscar dados diretamente dentro do componente, utilizando async/await, sem a necessidade de hooks como useEffect ou useState para chamadas iniciais de dados.\n\nAlém disso, o App Router oferece suporte nativo a estratégias de renderização como SSG (Static Site Generation), SSR (Server Side Rendering) e ISR (Incremental Static Regeneration), através de configurações simples como o export const dynamic e a função generateStaticParams."
+  },
+  {
+    "id": 2,
+    "titulo": "SEO Dinâmico com generateMetadata",
+    "slug": "seo-dinamico-com-generatemetadata",
+    "autor": "Amanda G P",
+    "dataPublicacao": "2026-02-03",
+    "resumo": "Aprenda a criar metadados dinâmicos para cada página do seu blog utilizando a função generateMetadata do Next.js 15.",
+    "conteudo": "Um dos pontos mais importantes para qualquer aplicação que deseja ser bem indexada pelos motores de busca é o SEO. No Next.js 15, a função generateMetadata permite que cada rota gere seus próprios metadados de forma assíncrona, com base nos dados da página.\n\nIsso é especialmente útil em blogs e e-commerces, onde cada artigo ou produto precisa ter um title e uma description únicos, refletindo o conteúdo real daquela página, em vez de usar metadados genéricos e repetidos.\n\nA função generateMetadata recebe os mesmos parâmetros da página, como params, permitindo buscar os dados do artigo e montar os metadados antes mesmo da renderização do conteúdo visual."
+  },
+  {
+    "id": 3,
+    "titulo": "SSG vs SSR: Quando usar cada estratégia",
+    "slug": "ssg-vs-ssr-quando-usar-cada-estrategia",
+    "autor": "Vinicius S",
+    "dataPublicacao": "2026-03-18",
+    "resumo": "Entenda as diferenças entre Static Site Generation e Server Side Rendering e saiba quando cada uma é mais indicada para o seu projeto.",
+    "conteudo": "No Next.js 15, podemos escolher entre diferentes estratégias de renderização para cada rota da nossa aplicação. O SSG (Static Site Generation) gera as páginas em tempo de build, tornando o carregamento extremamente rápido, sendo ideal para conteúdos que não mudam com frequência, como artigos de blog já publicados.\n\nJá o SSR (Server Side Rendering) gera a página a cada requisição, sendo ideal para conteúdos altamente dinâmicos, como dashboards personalizados ou dados que mudam a todo momento.\n\nPara escolher entre essas estratégias, utilizamos a função generateStaticParams em conjunto com export const dynamicParams para SSG, ou export const dynamic = 'force-dynamic' quando queremos forçar a renderização no servidor a cada requisição."
+  }
+]
